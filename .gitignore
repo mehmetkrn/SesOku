@@ -1,0 +1,9 @@
+bin/
+obj/
+publish/
+.serena/
+
+publish-test/
+.claude/
+SesOku.md
+*.zip
